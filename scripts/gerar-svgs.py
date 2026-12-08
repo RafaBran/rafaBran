@@ -128,7 +128,8 @@ def banner():
 
 
 STACK = ["Java", "Spring Boot", "Angular", "TypeScript", "PostgreSQL", "Oracle", "MySQL",
-         "APIs REST", "Microsserviços", "JWT", "PrimeNG", "Bootstrap", "SCSS", "Git"]
+         "APIs REST", "Microsserviços", "JWT", "PrimeNG", "Bootstrap", "SCSS", "Git",
+         "React Native", "Expo", "Node.js", "Fastify", "Prisma", "Python", "Docker", "Flyway"]
 
 
 def stack():
@@ -222,5 +223,20 @@ save("card-calculadora.svg", card(1, "Calculadora UNIALFA",
      "Resolução 063/2023: mostra a situação do aluno",
      "e quanto falta tirar em cada etapa."],
     ["Angular", "TypeScript", "Testes"], CYAN, EMERALD))
+save("card-bjj.svg", card(2, "BJJ for fun",
+    ["Administração de aulas de jiu-jitsu: turmas, presença,",
+     "técnicas e acompanhamento dos alunos. App mobile e API.",
+     "Uso pessoal e interno."],
+    ["React Native", "Fastify", "Prisma", "Expo"], PINK, VIOLET))
+save("card-atlantis.svg", card(3, "Atlantis",
+    ["Plataforma para organizar a preparação para concursos",
+     "públicos, antes e depois da publicação do edital.",
+     "API em Spring Boot com PostgreSQL e migrações Flyway."],
+    ["Java 25", "Spring Boot", "Angular", "Flyway"], EMERALD, CYAN))
+save("card-laco.svg", card(4, "LACO",
+    ["Laboratório de Análise do Comportamento Online: uma",
+     "plataforma para ensinar análise do comportamento em",
+     "universidades. Monorepo com web, mobile, API e Python."],
+    ["TypeScript", "Node.js", "Python", "uv"], VIOLET, PINK))
 save("footer.svg", footer())
 print("ok")

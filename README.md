@@ -8,12 +8,15 @@ Biologia e em Análise e Desenvolvimento de Sistemas pela UNIALFA, e moro em Goi
 
 <br>
 
-<img src="assets/stack.svg" alt="Stack: Java, Spring Boot, Angular, TypeScript, PostgreSQL, Oracle, MySQL, APIs REST, microsserviços, JWT, PrimeNG, Bootstrap, SCSS e Git" width="100%">
+<img src="assets/stack.svg" alt="Stack: Java, Spring Boot, Angular, TypeScript, PostgreSQL, Oracle, MySQL, APIs REST, microsserviços, JWT, PrimeNG, Bootstrap, SCSS, Git, React Native, Expo, Node.js, Fastify, Prisma, Python, Docker e Flyway" width="100%">
 
 <br>
 
 <a href="https://github.com/RafaBran/laec"><img src="assets/card-laec.svg" alt="LAEC: sistema de agendamento do laboratório da UNIALFA" width="49%"></a>
 <a href="https://github.com/RafaBran/calculadora-UNIALFA"><img src="assets/card-calculadora.svg" alt="Calculadora de notas UNIALFA" width="49%"></a>
+<a href="https://github.com/RafaBran/BJJ-for-fun"><img src="assets/card-bjj.svg" alt="BJJ for fun: aplicativo para administrar aulas de jiu-jitsu" width="49%"></a>
+<a href="https://github.com/RafaBran/atlantis"><img src="assets/card-atlantis.svg" alt="Atlantis: plataforma para preparação para concursos públicos" width="49%"></a>
+<a href="https://github.com/RafaBran/laco"><img src="assets/card-laco.svg" alt="LACO: laboratório de análise do comportamento online" width="49%"></a>
 
 <br><br>
 
